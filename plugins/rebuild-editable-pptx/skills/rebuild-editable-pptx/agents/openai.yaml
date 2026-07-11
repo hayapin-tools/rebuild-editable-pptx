@@ -1,0 +1,4 @@
+interface:
+  display_name: "高精度・編集可能PPTX再構築"
+  short_description: "画像を高精度な編集可能PowerPointへ再構築する"
+  default_prompt: "Use $rebuild-editable-pptx to convert the attached slide image into a high-fidelity, editable PowerPoint with QA evidence."

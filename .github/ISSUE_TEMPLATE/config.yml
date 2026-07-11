@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: セキュリティ問題の報告
+    url: https://github.com/hayapin-tools/rebuild-editable-pptx/security/advisories/new
+    about: 機密性のある脆弱性は公開Issueではなく、非公開で報告してください。

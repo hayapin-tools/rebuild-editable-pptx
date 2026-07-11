@@ -1,0 +1,28 @@
+# macOS and editor files
+.DS_Store
+*.swp
+*.swo
+
+# Python and Node caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+
+# Local environments and scratch work
+.venv/
+venv/
+tmp/
+.tmp/
+
+# Generated deliverables and release artifacts
+dist/
+outputs/
+plugins/rebuild-editable-pptx/skills/rebuild-editable-pptx/tests/output/
+*.pptx
+~$*
+
+# Local secrets
+.env
+.env.*
+!.env.example

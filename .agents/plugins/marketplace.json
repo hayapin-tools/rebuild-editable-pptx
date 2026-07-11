@@ -1,0 +1,20 @@
+{
+  "name": "hayapin-public",
+  "interface": {
+    "displayName": "Hayapin Public"
+  },
+  "plugins": [
+    {
+      "name": "rebuild-editable-pptx",
+      "source": {
+        "source": "local",
+        "path": "./plugins/rebuild-editable-pptx"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

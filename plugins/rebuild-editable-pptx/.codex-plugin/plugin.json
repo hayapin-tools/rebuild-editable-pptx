@@ -1,0 +1,40 @@
+{
+  "name": "rebuild-editable-pptx",
+  "version": "0.1.0-beta.1",
+  "description": "画像から編集可能なPowerPointを高精度に再構築するCodexプラグイン",
+  "author": {
+    "name": "Hayapin",
+    "url": "https://github.com/hayapin-tools"
+  },
+  "homepage": "https://github.com/hayapin-tools/rebuild-editable-pptx",
+  "repository": "https://github.com/hayapin-tools/rebuild-editable-pptx",
+  "license": "MIT",
+  "keywords": [
+    "powerpoint",
+    "pptx",
+    "editable-slides",
+    "image-to-pptx",
+    "japanese-ocr"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "編集可能PPTX再構築",
+    "shortDescription": "画像を編集可能なPowerPointへ高精度に再構築",
+    "longDescription": "スライド画像の文字、図形、線、表を可能な限りPowerPointの編集可能オブジェクトとして再構築し、見た目と編集可能性を別々に検証します。",
+    "developerName": "Hayapin",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/hayapin-tools/rebuild-editable-pptx",
+    "privacyPolicyURL": "https://github.com/hayapin-tools/rebuild-editable-pptx/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/hayapin-tools/rebuild-editable-pptx/blob/main/TERMS.md",
+    "defaultPrompt": [
+      "$rebuild-editable-pptx で添付画像を編集可能なPowerPointにしてください。",
+      "$rebuild-editable-pptx で複数のスライド画像を1つのPPTXに再構築してください。",
+      "$rebuild-editable-pptx を編集可能性優先モードで実行してください。"
+    ],
+    "brandColor": "#0B4F9C"
+  }
+}

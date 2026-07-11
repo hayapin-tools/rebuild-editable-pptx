@@ -1,0 +1,72 @@
+name: 不具合報告
+description: 再現できる不具合を報告します
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        元画像、患者情報、顧客情報、APIキー、機密資料を公開Issueへ添付しないでください。
+
+  - type: input
+    id: version
+    attributes:
+      label: バージョン
+      placeholder: 0.1.0-beta.1
+    validations:
+      required: true
+
+  - type: dropdown
+    id: codex_surface
+    attributes:
+      label: 利用環境
+      options:
+        - Codexデスクトップアプリ
+        - Codex CLI
+        - Codex IDE拡張
+        - その他
+    validations:
+      required: true
+
+  - type: dropdown
+    id: operating_system
+    attributes:
+      label: OS
+      options:
+        - macOS
+        - Windows
+        - Linux
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 問題の内容
+      description: 期待した結果と実際の結果を説明してください。
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 再現手順
+      description: 個人情報を含まない最小限の手順を書いてください。
+    validations:
+      required: true
+
+  - type: textarea
+    id: error
+    attributes:
+      label: 伏字済みのエラーまたはQA結果
+      description: 生のQAレポートは貼らず、sanitize_report.pyで作成した共有用コピーを確認してから貼り付けてください。
+      render: shell
+
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 公開情報の確認
+      options:
+        - label: 投稿内容に個人情報、機密情報、認証情報が含まれていないことを確認しました。
+          required: true
